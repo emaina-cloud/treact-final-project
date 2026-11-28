@@ -259,6 +259,7 @@ header .row {
 .header__email {
     width: 100%;
     max-width: 448px;
+    height: 68px;
     position: relative;
     display: flex;
     justify-content: flex-end;
@@ -296,6 +297,7 @@ header .row {
     margin: 8px;
     height: calc(100% - 16px);
     width: 160px;
+    border-radius: 500px;
     border: none;
     background-color: #6415ff;
     color: #fff;
@@ -423,6 +425,7 @@ QUALITY WORK ↓
 #quality .section__title,
 #values .section__title {
   line-height: 1.25;
+  font-size: 48px;
 }
 #quality .btn {
   margin-top: 32px;
@@ -1192,7 +1195,7 @@ MOBILE RESPONSIVENESS ↓
     bottom: -50px;
   }
   h1 {
-    font-size: 36px;
+    font-size: 48px;
     color: #1a202c;
     line-height: 1.25;
   }
